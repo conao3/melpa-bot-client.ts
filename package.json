@@ -21,5 +21,8 @@
         "webpack": "^5.112.2"
     },
     "author": "conao3",
-    "license": "AGPLv3"
+    "license": "AGPLv3",
+    "overrides": {
+        "minimatch": "^11.0.1"
+    }
 }
