@@ -3,7 +3,10 @@
         "lib": [
             "es2017"
         ],
-        "moduleResolution": "node",
+        "moduleResolution": "bundler",
+        "module": "esnext",
+        "strict": false,
+        "types": ["node"],
         "noUnusedLocals": true,
         "noUnusedParameters": true,
         "sourceMap": true,
