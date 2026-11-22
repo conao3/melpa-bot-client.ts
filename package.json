@@ -13,12 +13,12 @@
     "devDependencies": {
         "@types/aws-lambda": "^8.10.164",
         "@types/node": "^26.6.6",
-        "serverless-offline": "^14.8.4",
+        "serverless-offline": "^14.8.5",
         "serverless-webpack": "^5.16.2",
         "source-map-support": "^0.5.21",
         "ts-loader": "^9.6.2",
         "typescript": "^6.0.3",
-        "webpack": "^5.112.2"
+        "webpack": "^5.113.0"
     },
     "author": "conao3",
     "license": "AGPLv3",
