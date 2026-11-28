@@ -1,8 +1,14 @@
-#+title: melpa-bot-client.ts
 #+author: conao3
 
-[[https://github.com/conao3/melpa-bot-client.ts/blob/master/LICENSE][https://img.shields.io/github/license/conao3/melpa-bot-client.ts.svg?style=flat-square]]
-[[https://github.com/conao3/melpa-bot-client.ts/releases][https://img.shields.io/github/tag/conao3/melpa-bot-client.ts.svg?style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="melpa-bot-client.ts: A TypeScript client for melpa-bot that receives GitHub webhooks on AWS Lambda" width="880"></p>
+
+#+html: <p align="center"><strong>A TypeScript client for melpa-bot that receives GitHub webhooks on AWS Lambda</strong></p>
+
+#+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/melpa-bot-client.ts" alt="License"></a> <a href="https://github.com/conao3/melpa-bot-client.ts/stargazers"><img src="https://img.shields.io/github/stars/conao3/melpa-bot-client.ts?style=flat" alt="GitHub stars"></a></p>
+
+#+html: <p align="center"><a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#license">License</a></p>
+
+#+html: <h1>melpa-bot-client.ts</h1>
 
 * Overview
 
